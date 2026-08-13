@@ -1,0 +1,11 @@
+criterion,what_good_looks_like,old_score,new_score
+Title tag,"Intent + locality, <= 60 characters",35,90
+H1 / H2 hierarchy,One H1; H2s = questions,30,85
+Intent match,Helps choose a room this week,40,88
+Word count / depth,Enough for first-hand specifics,25,86
+Internal links,3-6 descriptive links to money URLs,15,80
+Images / alt,"Original, compressed, described",20,84
+Schema,Article + FAQ where honest,0,75
+CTA,One clear next step above the fold and at end,20,82
+Readability,"Short sentences, prices, hours",55,88
+E-E-A-T,"Named author, dated visit, real photos",30,78
